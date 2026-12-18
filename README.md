@@ -1,3 +1,5 @@
+<img width="1280" height="420" alt="Banner com a logo pro GitHub" src="https://github.com/user-attachments/assets/63d911ed-a841-4935-b49a-6e13d5698fb7" />
+
 # Olá, eu sou o Herbert Molina! 
 
 Profissional de tecnologia com mais de 12 anos de experiência em suporte,
